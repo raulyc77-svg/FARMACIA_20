@@ -1,0 +1,915 @@
+/* =========================================
+CONFIGURACIÓN GENERAL
+========================================= */
+
+* {
+  box-sizing: border-box;
+  }
+
+body {
+
+```
+margin: 0;
+
+font-family: "Segoe UI", Arial, sans-serif;
+
+background: linear-gradient(
+    135deg,
+    #e3f2fd,
+    #f5f7fa
+);
+
+color: #263238;
+```
+
+}
+
+/* =========================================
+CONTENEDOR PRINCIPAL
+========================================= */
+
+.contenedor {
+
+```
+width: 94%;
+
+max-width: 1250px;
+
+margin: 35px auto;
+
+background: white;
+
+padding: 35px;
+
+border-radius: 20px;
+
+box-shadow:
+
+    0 10px 35px rgba(0, 0, 0, 0.12);
+```
+
+}
+
+/* =========================================
+ENCABEZADO DEL SISTEMA
+========================================= */
+
+header {
+
+```
+text-align: center;
+
+margin-bottom: 35px;
+
+padding-bottom: 25px;
+
+border-bottom: 1px solid #e0e0e0;
+```
+
+}
+
+header h1 {
+
+```
+margin: 0;
+
+font-size: 36px;
+
+color: #1565c0;
+```
+
+}
+
+header p {
+
+```
+color: #607d8b;
+
+font-size: 17px;
+```
+
+}
+
+/* =========================================
+INFORMACIÓN DEL USUARIO
+========================================= */
+
+.usuario-info {
+
+```
+display: inline-block;
+
+margin-top: 15px;
+
+padding: 10px 20px;
+
+border-radius: 25px;
+
+background: #e3f2fd;
+
+color: #1565c0;
+
+font-weight: bold;
+```
+
+}
+
+/* =========================================
+BOTÓN CERRAR SESIÓN
+========================================= */
+
+.btn-salir {
+
+```
+display: inline-block;
+
+margin-top: 15px;
+
+padding: 10px 20px;
+
+background: #e53935;
+
+color: white;
+
+text-decoration: none;
+
+border-radius: 8px;
+
+font-weight: bold;
+
+transition: 0.3s;
+```
+
+}
+
+.btn-salir:hover {
+
+```
+background: #b71c1c;
+
+transform: translateY(-2px);
+```
+
+}
+
+/* =========================================
+MENÚ PRINCIPAL
+========================================= */
+
+.menu {
+
+```
+display: grid;
+
+grid-template-columns: repeat(4, 1fr);
+
+gap: 22px;
+```
+
+}
+
+/* =========================================
+MÓDULOS
+========================================= */
+
+.modulo {
+
+```
+background: white;
+
+border-radius: 15px;
+
+overflow: hidden;
+
+border: 1px solid #e0e0e0;
+
+box-shadow:
+
+    0 5px 15px rgba(0, 0, 0, 0.08);
+
+transition: 0.3s;
+```
+
+}
+
+.modulo:hover {
+
+```
+transform: translateY(-5px);
+
+box-shadow:
+
+    0 10px 25px rgba(0, 0, 0, 0.15);
+```
+
+}
+
+.modulo h2 {
+
+```
+margin: 0;
+
+padding: 18px;
+
+background: linear-gradient(
+
+    135deg,
+
+    #1565c0,
+
+    #42a5f5
+
+);
+
+color: white;
+
+text-align: center;
+
+font-size: 18px;
+```
+
+}
+
+.modulo a {
+
+```
+display: block;
+
+padding: 16px 18px;
+
+text-decoration: none;
+
+color: #37474f;
+
+border-bottom: 1px solid #eeeeee;
+
+transition: 0.3s;
+```
+
+}
+
+.modulo a:hover {
+
+```
+background: #e3f2fd;
+
+color: #1565c0;
+
+padding-left: 25px;
+```
+
+}
+
+/* =========================================
+FORMULARIOS
+========================================= */
+
+form {
+
+```
+max-width: 650px;
+
+margin: 25px auto;
+```
+
+}
+
+label {
+
+```
+display: block;
+
+margin-top: 15px;
+
+margin-bottom: 7px;
+
+font-weight: bold;
+
+color: #37474f;
+```
+
+}
+
+input,
+
+select,
+
+textarea {
+
+```
+width: 100%;
+
+padding: 13px;
+
+border: 1px solid #cfd8dc;
+
+border-radius: 8px;
+
+font-size: 15px;
+
+outline: none;
+
+transition: 0.3s;
+```
+
+}
+
+input:focus,
+
+select:focus,
+
+textarea:focus {
+
+```
+border-color: #1565c0;
+
+box-shadow:
+
+    0 0 0 3px rgba(
+
+        21,
+
+        101,
+
+        192,
+
+        0.15
+
+    );
+```
+
+}
+
+/* =========================================
+BOTONES
+========================================= */
+
+button,
+
+.btn {
+
+```
+display: inline-block;
+
+margin-top: 20px;
+
+padding: 12px 24px;
+
+border: none;
+
+border-radius: 8px;
+
+background: linear-gradient(
+
+    135deg,
+
+    #1565c0,
+
+    #42a5f5
+
+);
+
+color: white;
+
+font-size: 15px;
+
+font-weight: bold;
+
+cursor: pointer;
+
+text-decoration: none;
+
+transition: 0.3s;
+```
+
+}
+
+button:hover,
+
+.btn:hover {
+
+```
+transform: translateY(-2px);
+
+box-shadow:
+
+    0 8px 18px rgba(
+
+        21,
+
+        101,
+
+        192,
+
+        0.3
+
+    );
+```
+
+}
+
+/* =========================================
+   TABLAS
+   Estilos generales para todas las tablas
+========================================= */
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* Encabezado de la tabla */
+table tr th{
+    background: #1565c0 !important;
+    color: #ffffff !important;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: left;
+}
+
+/* Celdas de la tabla */
+td{
+    padding: 12px;
+    border-bottom: 1px solid #eeeeee;
+    color: #263238;           /* Color del texto */
+}
+
+/* Efecto al pasar el mouse sobre una fila */
+tr:hover{
+    background: #f5f9ff;
+}
+
+/* =========================================
+BOTÓN EDITAR
+========================================= */
+
+.btn-editar {
+
+```
+background: #f9a825;
+
+color: white;
+
+padding: 7px 12px;
+
+border-radius: 6px;
+
+text-decoration: none;
+
+font-weight: bold;
+```
+
+}
+
+.btn-editar:hover {
+
+```
+background: #f57f17;
+```
+
+}
+
+/* =========================================
+BOTÓN ELIMINAR
+========================================= */
+
+.btn-eliminar {
+
+```
+background: #e53935;
+
+color: white;
+
+padding: 7px 12px;
+
+border-radius: 6px;
+
+text-decoration: none;
+
+font-weight: bold;
+```
+
+}
+
+.btn-eliminar:hover {
+
+```
+background: #b71c1c;
+```
+
+}
+
+/* =========================================
+MENSAJES
+========================================= */
+
+.mensaje {
+
+```
+padding: 14px;
+
+margin: 15px auto;
+
+max-width: 650px;
+
+border-radius: 8px;
+
+background: #e8f5e9;
+
+color: #2e7d32;
+
+text-align: center;
+
+font-weight: bold;
+```
+
+}
+
+.error {
+
+```
+padding: 14px;
+
+margin: 15px auto;
+
+max-width: 650px;
+
+border-radius: 8px;
+
+background: #ffebee;
+
+color: #c62828;
+
+text-align: center;
+
+font-weight: bold;
+```
+
+}
+
+/* =========================================
+   LOGIN PROFESIONAL
+========================================= */
+
+.login-body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:"Segoe UI",Arial,sans-serif;
+    background:linear-gradient(135deg,#0d47a1,#1976d2,#42a5f5,#64b5f6);
+    background-size:300% 300%;
+    animation:fondo 12s ease infinite;
+}
+
+@keyframes fondo{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.login-card{
+    width:420px;
+    padding:45px 40px;
+    border-radius:22px;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.35);
+    box-shadow:0 20px 60px rgba(0,0,0,.30);
+    animation:subir .7s ease;
+}
+
+@keyframes subir{
+    from{
+        opacity:0;
+        transform:translateY(35px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.login-logo{
+    width:100px;
+    height:100px;
+    margin:0 auto 20px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#1565c0,#42a5f5);
+    color:white;
+    font-size:48px;
+    box-shadow:0 10px 25px rgba(21,101,192,.35);
+}
+
+.login-card h1{
+    text-align:center;
+    color:#1565c0;
+    font-size:30px;
+    margin-bottom:8px;
+}
+
+.login-subtitulo{
+    text-align:center;
+    color:#78909c;
+    margin-bottom:30px;
+}
+
+.campo{
+    margin-bottom:20px;
+}
+
+.campo label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+    color:#37474f;
+}
+
+.campo-password{
+    position:relative;
+}
+
+.campo input{
+    width:100%;
+    padding:15px;
+    padding-right:50px;
+    border:1px solid #cfd8dc;
+    border-radius:10px;
+    background:#f8fbff;
+    font-size:15px;
+    outline:none;
+    transition:.3s;
+}
+
+.campo input:focus{
+    border-color:#1976d2;
+    background:white;
+    box-shadow:0 0 0 4px rgba(25,118,210,.15);
+}
+
+#togglePassword{
+    position:absolute;
+    top:50%;
+    right:15px;
+    transform:translateY(-50%);
+    color:#90a4ae;
+    cursor:pointer;
+    font-size:19px;
+    transition:.3s;
+}
+
+#togglePassword:hover{
+    color:#1565c0;
+}
+
+.btn-login{
+    width:100%;
+    padding:15px;
+    margin-top:10px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(135deg,#1565c0,#42a5f5);
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn-login:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(21,101,192,.35);
+}
+
+.login-error{
+    background:#ffebee;
+    color:#c62828;
+    padding:12px;
+    border-radius:8px;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.login-footer{
+    margin-top:25px;
+    text-align:center;
+    color:#90a4ae;
+    font-size:13px;
+}
+
+@media(max-width:480px){
+
+    .login-card{
+        width:92%;
+        padding:35px 25px;
+    }
+
+    .login-logo{
+        width:80px;
+        height:80px;
+        font-size:40px;
+    }
+
+    .login-card h1{
+        font-size:26px;
+    }
+
+}
+
+/* =========================================
+DISEÑO RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+```
+.menu {
+
+    grid-template-columns: repeat(
+
+        2,
+
+        1fr
+
+    );
+
+}
+```
+
+}
+
+@media (max-width: 600px) {
+
+```
+.menu {
+
+    grid-template-columns: 1fr;
+
+}
+
+.contenedor {
+
+    width: 95%;
+
+    padding: 20px;
+
+}
+
+header h1 {
+
+    font-size: 28px;
+
+}
+
+.login-card {
+
+    width: 90%;
+
+    padding: 35px 25px;
+
+}
+```
+/* =========================================
+CORRECCIÓN: ALINEACIÓN DEL ÍCONO (OJITO)
+========================================= */
+
+.campo-password {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+/* Ajuste del input para no tapar el ícono */
+.campo-password input {
+    width: 100%;
+    padding-right: 45px; /* Espacio reservado para el ícono */
+}
+
+/* Centrado absoluto del ícono dentro del input */
+#togglePassword {
+    position: absolute;
+    right: 15px;
+    cursor: pointer;
+    color: #90a4ae;
+    font-size: 18px;
+    transition: color 0.3s;
+    /* Esto asegura que el ícono no se desplace */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#togglePassword:hover {
+    color: #1565c0;
+}
+/* Asegurar que el contenedor padre sea el ancla */
+.campo {
+    text-align: left;
+    margin-bottom: 20px;
+    position: relative; /* Clave: el contenedor padre ahora controla el ojo */
+}
+
+/* El input debe dejar espacio a la derecha */
+.campo-password input {
+    width: 100%;
+    padding: 15px;
+    padding-right: 45px; /* Espacio para que el texto no tape al ojo */
+    border: 1px solid #cfd8dc;
+    border-radius: 10px;
+    font-size: 15px;
+    box-sizing: border-box; /* Asegura que el padding no rompa el ancho */
+}
+
+/* Posicionamiento absoluto exacto dentro del contenedor .campo */
+#togglePassword {
+    position: absolute;
+    right: 15px;
+    top: 50px; /* Ajusta este valor (45px-55px) hasta que quede centrado verticalmente */
+    cursor: pointer;
+    color: #90a4ae;
+    font-size: 18px;
+    z-index: 10;
+}
+/* =========================================
+... (Todo tu código anterior se mantiene igual hasta el final del media query) ...
+========================================= */
+
+@media (max-width: 600px) {
+    .menu { grid-template-columns: 1fr; }
+    .contenedor { width: 95%; padding: 20px; }
+    header h1 { font-size: 28px; }
+    .login-card { width: 90%; padding: 35px 25px; }
+} 
+/* <--- AQUÍ TERMINA TU MEDIA QUERY. TODO LO SIGUIENTE VA FUERA. */
+
+/* =========================================
+CORRECCIÓN: ALINEACIÓN DEL ÍCONO (OJITO)
+========================================= */
+
+.campo-password {
+    position: relative;
+    width: 100%;
+}
+
+.campo-password input {
+    width: 100%;
+    padding: 15px;
+    padding-right: 45px; /* Espacio para que el texto no tape al ojo */
+    border: 1px solid #cfd8dc;
+    border-radius: 10px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+#togglePassword {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%); /* Esto centra el ícono perfectamente sin importar el alto */
+    cursor: pointer;
+    color: #90a4ae;
+    font-size: 18px;
+    z-index: 10;
+}
+
+#togglePassword:hover {
+    color: #1565c0;
+}
+/*=========================================
+    ENLACE RECUPERAR CONTRASEÑA
+=========================================*/
+
+.login-link{
+    text-align:center;
+    margin-top:18px;
+}
+
+.login-link a,
+.login-link a:visited{
+    color:#1565c0;
+    text-decoration:none;
+    font-size:15px;
+    font-weight:bold;
+}
+
+.login-link a:hover{
+    color:#0d47a1;
+    text-decoration:underline;
+}
+
+.login-link a:active{
+    color:#1976d2;
+}
+
+
